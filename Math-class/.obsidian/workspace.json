@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "1cae11d5a9091924",
+    "type": "split",
+    "children": [
+      {
+        "id": "3fb8fc3de0d2b89f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "95b9940b0f7ae733",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "必修二/立体几何专题/外接球.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "外接球"
+            }
+          },
+          {
+            "id": "14b24e8dbd67dbc9",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "必修二/立体几何专题/外接球图片与代码/Figure_1.png"
+              },
+              "icon": "lucide-image",
+              "title": "Figure_1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "031d2ca07e5d8b22",
+    "type": "split",
+    "children": [
+      {
+        "id": "8ba9ea2904bd3743",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b63929b3a9958aa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "3fd3c8287fee02b0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "864b90d61946b331",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "67afed9549b9efdc",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6a719b3e9f85266",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a69e1008a9444b87",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "085ed48e64c16827",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "5ad3158732c80ad8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "d0fbb5c8b6b2c2c0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "eec8100648e43873",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "6b63929b3a9958aa",
+  "lastOpenFiles": [
+    "必修二/立体几何专题/外接球图片与代码/6666661.png",
+    "必修二/立体几何专题/外接球图片与代码/21313131.png",
+    "必修二/立体几何专题/外接球图片与代码/645645_1.png",
+    "必修二/立体几何专题/外接球图片与代码/1331231.png",
+    "必修二/立体几何专题/外接球图片与代码/Figure_1.png",
+    "必修二/立体几何专题/外接球图片与代码/3213.png",
+    "必修二/立体几何专题/外接球.md",
+    "必修二/立体几何专题/外接球图片与代码/Pasted image 20260505171731.png",
+    "必修二/立体几何专题/外接球图片与代码/Pasted image 20260505170058.png",
+    "必修二/立体几何专题/外接球图片与代码/Pasted image 20260505164548.png",
+    "必修二/立体几何专题/外接球图片与代码/Pasted image 20260505160436.png",
+    "必修二/立体几何专题/外接球图片与代码/Pasted image 20260505145648.png",
+    "必修二/立体几何专题/外接球图片与代码/code.md",
+    "必修二/正弦定理.md",
+    "必修二/必修二图片",
+    "().md",
+    "开始.md",
+    "Excalidraw/外接球 2026-05-05 17.54.01.excalidraw.md",
+    "Excalidraw/外接球 2026-05-05 17.50.14.excalidraw.md",
+    "Excalidraw/Drawing 2026-05-05 17.47.05.excalidraw.md",
+    "Excalidraw/Drawing 2026-05-05 17.44.29.excalidraw.md",
+    "Excalidraw",
+    "必修二/立体几何专题/外接球图片与代码",
+    "必修二/立体几何专题",
+    "必修二/平面向量专题",
+    "必修二",
+    "未命名.base",
+    "必修一/未命名.md",
+    "必修一",
+    "创建链接.md"
+  ]
+}
